@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hospital Recruitment Application Form — Govt Style</title>
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background: #f8f9fa; }
+    .card { margin-top: 20px; }
+    .field-label { font-weight:600; }
+    .small-muted { font-size:0.85rem; color:#6c757d }
+    .form-section { margin-bottom: 1.5rem; }
+    .app-num { font-family: monospace; font-weight:700 }
+    .preview-box { background:#fff; padding:20px; border-radius:6px; box-shadow:0 0 8px rgba(0,0,0,0.04) }
+    @media print { .no-print { display:none !important } }
+  </style>
+</head>
+<body>
+<div class="container">
+  <div class="row justify-content-center">
+    <div class="col-12 col-lg-10">
+      <div class="card">
+        <div class="card-body">
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <div>
+              <h4 class="mb-0">Malti Devi Hospital — Recruitment Application Form 2025</h4>
+              <div class="small-muted">Govt-style printable & web-ready single-page form</div>
+            </div>
+            <div class="text-end">
+              <div>Application No.</div>
+              <div id="appNumber" class="app-num">AUTOGEN-000000</div>
+            </div>
+          </div>
+
+          <form id="jobForm">
+
+            <!-- PERSONAL -->
+            <div class="form-section">
+              <h6>Section I — Personal Details</h6>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="field-label">Full Name *</label>
+                  <input required name="fullName" type="text" class="form-control" placeholder="As per Aadhar / Degree">
+                </div>
+                <div class="col-md-6">
+                  <label class="field-label">Father / Husband Name</label>
+                  <input name="parentName" type="text" class="form-control">
+                </div>
+                <div class="col-md-3">
+                  <label class="field-label">Date of Birth *</label>
+                  <input required name="dob" type="date" class="form-control">
+                </div>
+                <div class="col-md-3">
+                  <label class="field-label">Gender</label>
+                  <select name="gender" class="form-select">
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+                <div class="col-md-3">
+                  <label class="field-label">Category</label>
+                  <select name="category" class="form-select">
+                    <option>UR</option>
+                    <option>OBC</option>
+                    <option>SC</option>
+                    <option>ST</option>
+                    <option>EWS</option>
+                  </select>
+                </div>
+                <div class="col-md-3">
+                  <label class="field-label">Nationality</label>
+                  <input name="nationality" class="form-control" value="Indian">
+                </div>
+
+                <div class="col-md-4">
+                  <label class="field-label">Mobile Number *</label>
+                  <input required name="mobile" type="tel" class="form-control" placeholder="10-digit mobile">
+                </div>
+                <div class="col-md-4">
+                  <label class="field-label">Alternate Mobile</label>
+                  <input name="altMobile" type="tel" class="form-control">
+                </div>
+                <div class="col-md-4">
+                  <label class="field-label">Email ID *</label>
+                  <input required name="email" type="email" class="form-control" placeholder="name@example.com">
+                </div>
+
+                <div class="col-12">
+                  <label class="field-label">Permanent Address *</label>
+                  <textarea required name="permAddress" class="form-control" rows="2"></textarea>
+                </div>
+                <div class="col-12">
+                  <label class="field-label">Correspondence Address</label>
+                  <textarea name="corrAddress" class="form-control" rows="2"></textarea>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="field-label">Identification Mark (if any)</label>
+                  <input name="idMark" class="form-control">
+                </div>
+
+              </div>
+            </div>
+
+            <!-- POST APPLIED -->
+            <div class="form-section">
+              <h6>Section II — Post Applied For</h6>
+              <div class="row g-3 align-items-end">
+                <div class="col-md-6">
+                  <label class="field-label">Select Post *</label>
+                  <select required name="post" class="form-select">
+                    <option value="Medical Officer">Medical Officer / Duty Doctor</option>
+                    <option value="RMO">RMO</option>
+                    <option value="Staff Nurse">Staff Nurse</option>
+                    <option value="Nursing Superintendent">Nursing Superintendent</option>
+                    <option value="TPA Executive">TPA Executive</option>
+                    <option value="Front Desk">Front Desk Executive</option>
+                    <option value="Pharmacist">Pharmacist</option>
+                    <option value="Lab Technician">Lab Technician</option>
+                    <option value="Radiology Technician">Radiology Technician</option>
+                    <option value="ICU Technician">ICU Technician</option>
+                    <option value="Ward Boy">Ward Boy</option>
+                    <option value="Receptionist">Receptionist</option>
+                    <option value="Housekeeping Supervisor">Housekeeping Supervisor</option>
+                    <option value="Ambulance Driver">Ambulance Driver</option>
+                    <option value="Other">Other (specify on resume)</option>
+                  </select>
+                </div>
+                <div class="col-md-3">
+                  <label class="field-label">Preferred Shift</label>
+                  <select name="shift" class="form-select">
+                    <option>Day</option>
+                    <option>Night</option>
+                    <option>Rotational</option>
+                  </select>
+                </div>
+                <div class="col-md-3">
+                  <label class="field-label">Expected Salary (INR)</label>
+                  <input name="salary" class="form-control">
+                </div>
+              </div>
+            </div>
+
+            <!-- EDUCATION (simple repeatable rows) -->
+            <div class="form-section">
+              <h6>Section III — Educational Qualifications</h6>
+              <div id="eduRows">
+                <!-- Row template will be cloned -->
+              </div>
+              <div class="mt-2">
+                <button type="button" id="addEdu" class="btn btn-sm btn-outline-primary">+ Add Qualification</button>
+              </div>
+            </div>
+
+            <!-- REGISTRATION -->
+            <div class="form-section">
+              <h6>Section IV — Professional Registration (If applicable)</h6>
+              <div class="row g-3">
+                <div class="col-md-4">
+                  <label class="field-label">Council / Board</label>
+                  <input name="council" class="form-control">
+                </div>
+                <div class="col-md-4">
+                  <label class="field-label">Registration No.</label>
+                  <input name="regNo" class="form-control">
+                </div>
+                <div class="col-md-4">
+                  <label class="field-label">Valid Upto</label>
+                  <input name="regValid" type="date" class="form-control">
+                </div>
+                <div class="col-12">
+                  <label class="field-label">Upload Registration Certificate</label>
+                  <input name="regFile" class="form-control" type="file" accept="application/pdf,image/*">
+                </div>
+              </div>
+            </div>
+
+            <!-- EXPERIENCE -->
+            <div class="form-section">
+              <h6>Section V — Work Experience</h6>
+              <div id="expRows"></div>
+              <div class="mt-2"><button type="button" id="addExp" class="btn btn-sm btn-outline-primary">+ Add Experience</button></div>
+            </div>
+
+            <!-- DOCUMENTS -->
+            <div class="form-section">
+              <h6>Section VI — Documents (Upload)</h6>
+              <div class="row g-3">
+                <div class="col-md-4">
+                  <label class="field-label">Passport Photo (jpg/png)</label>
+                  <input required id="photo" name="photo" class="form-control" type="file" accept="image/*">
+                </div>
+                <div class="col-md-4">
+                  <label class="field-label">Signature (jpg/png)</label>
+                  <input required id="sign" name="signature" class="form-control" type="file" accept="image/*">
+                </div>
+                <div class="col-md-4">
+                  <label class="field-label">Resume (PDF)</label>
+                  <input required id="resume" name="resume" class="form-control" type="file" accept="application/pdf">
+                </div>
+
+                <div class="col-md-6">
+                  <label class="field-label">Aadhaar (front/back) PDF/JPG</label>
+                  <input id="aadhaar" name="aadhaar" class="form-control" type="file" accept="application/pdf,image/*">
+                </div>
+                <div class="col-md-6">
+                  <label class="field-label">Other Certificates (zip/pdf)</label>
+                  <input id="others" name="others" class="form-control" type="file" accept="application/pdf,application/zip,image/*" multiple>
+                </div>
+              </div>
+            </div>
+
+            <!-- DECLARATION -->
+            <div class="form-section">
+              <h6>Section VII — Declaration</h6>
+              <div class="form-check mb-2">
+                <input required class="form-check-input" type="checkbox" id="dec1">
+                <label class="form-check-label" for="dec1">I hereby declare that the information provided is true and correct to the best of my knowledge. I understand that my candidature may be cancelled if any information is found false.</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="dec2">
+                <label class="form-check-label" for="dec2">I agree to allow the hospital to verify my documents and contact previous employers.</label>
+              </div>
+            </div>
+
+            <div class="d-flex gap-2 no-print">
+              <button id="previewBtn" type="button" class="btn btn-primary">Preview Application</button>
+              <button id="downloadPdf" type="button" class="btn btn-success">Download PDF</button>
+              <button id="submitBtn" type="button" class="btn btn-outline-secondary">Submit (POST)</button>
+              <div class="ms-auto small-muted align-self-center">Use "Submit" only if your server endpoint is configured.</div>
+            </div>
+
+            <!-- PAYMENT SECTION ADDED -->
+  <h3 class="section-title mt-4">Application Fee</h3>
+  <div class="form-section">
+      <label>Fixed Application Fee</label>
+      <input type="text" value="₹250 (Non-refundable)" readonly />
+  </div>
+
+  <!-- PAYMENT DETAILS -->
+
+  <h3 class="section-title mt-4">Scan & Pay (UPI / Paytm)</h3>
+  <div class="form-section" style="text-align:center;">
+      <p><strong>Pay ₹250 Application Fee</strong></p>
+      <img src="https://files.chatgpt.com/sandbox/mnt/data/1000056882.png" alt="Payment QR" style="max-width:300px; border:1px solid #ccc; border-radius:10px;" />
+      <p><strong>UPI ID:</strong> paytmqr2810050501011e6k7z…</p>
+      <p><strong>Name:</strong> AKASH</p>
+      <p><strong>Mobile:</strong> 8130015154</p>
+  </div>
+  <h3 class="section-title mt-4">Payment Details</h3>
+  <div class="form-section">
+      <label for="paymentMode">Payment Mode</label>
+      <select id="paymentMode" name="paymentMode" required>
+          <option value="">Select Payment Method</option>
+          <option value="upi">UPI</option>
+          <option value="card">Debit/Credit Card</option>
+          <option value="netbanking">Net Banking</option>
+          <option value="cash">Cash</option>
+      </select>
+
+      <label for="transactionId">Transaction ID / UPI Ref No.</label>
+      <input type="text" id="transactionId" name="transactionId" placeholder="Enter Transaction/Reference Number" required />
+
+      <label for="paymentScreenshot">Upload Payment Screenshot</label>
+      <input type="file" id="paymentScreenshot" name="paymentScreenshot" accept="image/*,application/pdf" />
+  </div>
+
+</form>
+
+          <!-- PREVIEW AREA -->
+          <div id="previewArea" class="mt-4" style="display:none">
+            <h6>Application Preview</h6>
+            <div id="previewCard" class="preview-box"></div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="mt-3 small-muted text-center">Tip: Host this single HTML on any web server (cPanel / nginx). For secure file uploads & persistent storage implement a server backend (example: PHP/Node) to receive files.</div>
+    </div>
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<!-- html2pdf for client-side PDF generation -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.3/html2pdf.bundle.min.js"></script>
+
+<script>
+// ------------------ Utilities ------------------
+function genAppNumber(){
+  const now = new Date();
+  const y = now.getFullYear().toString().slice(-2);
+  const m = String(now.getMonth()+1).padStart(2,'0');
+  const d = String(now.getDate()).padStart(2,'0');
+  const s = String(Math.floor(Math.random()*90000)+10000);
+  return `MDH-${y}${m}${d}-${s}`;
+}
+
+// ------------------ Dynamic rows ------------------
+const eduTemplate = () => {
+  return `
+  <div class="row g-2 mb-2 edu-row">
+    <div class="col-md-3"><input name="exam" class="form-control" placeholder="Exam (eg. MBBS, BSc)" required></div>
+    <div class="col-md-3"><input name="board" class="form-control" placeholder="Board/University" required></div>
+    <div class="col-md-2"><input name="year" type="text" class="form-control" placeholder="Year" required></div>
+    <div class="col-md-2"><input name="marks" class="form-control" placeholder="% / Grade"></div>
+    <div class="col-md-2 text-end"><button type="button" class="btn btn-sm btn-outline-danger remove-edu">Remove</button></div>
+  </div>`;
+}
+const expTemplate = () => {
+  return `
+  <div class="row g-2 mb-2 exp-row">
+    <div class="col-md-3"><input name="org" class="form-control" placeholder="Hospital / Org" required></div>
+    <div class="col-md-3"><input name="designation" class="form-control" placeholder="Designation" required></div>
+    <div class="col-md-2"><input name="from" type="date" class="form-control" required></div>
+    <div class="col-md-2"><input name="to" type="date" class="form-control" required></div>
+    <div class="col-md-2 text-end"><button type="button" class="btn btn-sm btn-outline-danger remove-exp">Remove</button></div>
+  </div>`;
+}
+
+// init
+document.addEventListener('DOMContentLoaded', ()=>{
+  // set app number
+  const appNum = genAppNumber();
+  document.getElementById('appNumber').textContent = appNum;
+
+  // add default edu row and exp row
+  document.getElementById('eduRows').insertAdjacentHTML('beforeend', eduTemplate());
+  document.getElementById('expRows').insertAdjacentHTML('beforeend', expTemplate());
+
+  // add handlers
+  document.getElementById('addEdu').addEventListener('click', ()=> document.getElementById('eduRows').insertAdjacentHTML('beforeend', eduTemplate()));
+  document.getElementById('addExp').addEventListener('click', ()=> document.getElementById('expRows').insertAdjacentHTML('beforeend', expTemplate()));
+
+  document.body.addEventListener('click', (e)=>{
+    if(e.target && e.target.classList.contains('remove-edu')) e.target.closest('.edu-row').remove();
+    if(e.target && e.target.classList.contains('remove-exp')) e.target.closest('.exp-row').remove();
+  });
+
+  // Preview
+  document.getElementById('previewBtn').addEventListener('click', ()=> showPreview(appNum));
+
+  // PDF download
+  document.getElementById('downloadPdf').addEventListener('click', ()=> downloadPdf(appNum));
+
+  // Submit (POST)
+  document.getElementById('submitBtn').addEventListener('click', ()=> submitForm(appNum));
+});
+
+// ------------------ Build Preview ------------------
+function collectFormData(){
+  const f = document.getElementById('jobForm');
+  const data = {};
+  const formData = new FormData(f);
+  // simple fields
+  for(const [k,v] of formData.entries()){
+    if(!data[k]) data[k]=v;
+    else {
+      // handle multiple same-named entries (like edu rows)
+      if(Array.isArray(data[k])) data[k].push(v); else data[k]=[data[k],v];
+    }
+  }
+  return {data, formData};
+}
+
+async function fileToDataUrl(file){
+  if(!file) return null;
+  return new Promise((res,rej)=>{
+    const r=new FileReader();
+    r.onload = ()=> res(r.result);
+    r.onerror = rej;
+    r.readAsDataURL(file);
+  });
+}
+
+async function showPreview(appNum){
+  // basic validation
+  const form = document.getElementById('jobForm');
+  if(!form.checkValidity()){
+    form.reportValidity();
+    return;
+  }
+  const {data, formData} = collectFormData();
+  const preview = document.getElementById('previewCard');
+  preview.innerHTML = '';
+
+  const header = document.createElement('div');
+  header.innerHTML = `<div class="d-flex justify-content-between"><div><h5>Application — ${appNum}</h5><div class="small-muted">Malti Devi Hospital</div></div><div><img id='pv-photo' style='max-width:100px;border:1px solid #ddd;padding:4px'/></div></div><hr/>`;
+  preview.appendChild(header);
+
+  const p = document.createElement('div');
+  p.innerHTML = `<p><strong>Name:</strong> ${formData.get('fullName') || ''} <br>
+  <strong>DOB:</strong> ${formData.get('dob') || ''} &nbsp; <strong>Gender:</strong> ${formData.get('gender') || ''}<br>
+  <strong>Category:</strong> ${formData.get('category') || ''} &nbsp; <strong>Mobile:</strong> ${formData.get('mobile') || ''}</p>
+  <p><strong>Post Applied:</strong> ${formData.get('post') || ''} &nbsp; <strong>Shift:</strong> ${formData.get('shift') || ''}</p>
+  <p><strong>Permanent Address:</strong><br>${formData.get('permAddress') || ''}</p>`;
+  preview.appendChild(p);
+
+  // qualifications
+  const qual = document.createElement('div');
+  qual.innerHTML = `<h6>Educational Qualifications</h6>`;
+  const eduRows = document.querySelectorAll('.edu-row');
+  const ul = document.createElement('div');
+  eduRows.forEach(r=>{
+    const exam = r.querySelector('[name="exam"]').value || '';
+    const board = r.querySelector('[name="board"]').value || '';
+    const year = r.querySelector('[name="year"]').value || '';
+    const marks = r.querySelector('[name="marks"]').value || '';
+    const row = document.createElement('div');
+    row.textContent = `${exam} — ${board} — ${year} — ${marks}`;
+    ul.appendChild(row);
+  });
+  qual.appendChild(ul);
+  preview.appendChild(qual);
+
+  // experience
+  const exp = document.createElement('div');
+  exp.innerHTML = `<h6>Work Experience</h6>`;
+  const expRows = document.querySelectorAll('.exp-row');
+  const expDiv = document.createElement('div');
+  expRows.forEach(r=>{
+    const org = r.querySelector('[name="org"]').value || '';
+    const des = r.querySelector('[name="designation"]').value || '';
+    const from = r.querySelector('[name="from"]').value || '';
+    const to = r.querySelector('[name="to"]').value || '';
+    const row = document.createElement('div');
+    row.textContent = `${org} — ${des} — ${from} to ${to}`;
+    expDiv.appendChild(row);
+  });
+  exp.appendChild(expDiv);
+  preview.appendChild(exp);
+
+  // files: show photo and signature (if image)
+  const photoFile = document.getElementById('photo').files[0];
+  const signFile = document.getElementById('sign').files[0];
+  if(photoFile) fileToDataUrl(photoFile).then(url=> document.getElementById('pv-photo').src = url);
+
+  if(signFile){
+    const img = document.createElement('img');
+    img.style.maxWidth = '150px';
+    fileToDataUrl(signFile).then(url=>{ img.src = url; preview.appendChild(document.createElement('hr')); preview.appendChild(img); });
+  }
+
+  document.getElementById('previewArea').style.display = 'block';
+  window.scrollTo({top: document.getElementById('previewArea').offsetTop-20, behavior:'smooth'});
+}
+
+// ------------------ PDF ------------------
+function downloadPdf(appNum){
+  // ensure preview up-to-date
+  showPreview(appNum).then?.(()=>{
+    const element = document.getElementById('previewCard');
+    // add header/footer options
+    const opt = {
+      margin:       10,
+      filename:     `${appNum}.pdf`,
+      image:        { type: 'jpeg', quality: 0.98 },
+      html2canvas:  { scale: 2 },
+      jsPDF:        { unit: 'mm', format: 'a4', orientation: 'portrait' }
+    };
+    html2pdf().set(opt).from(element).save();
+  });
+}
+
+// ------------------ Submit to server (example POST) ------------------
+async function submitForm(appNum){
+  const form = document.getElementById('jobForm');
+  if(!form.checkValidity()){ form.reportValidity(); return; }
+  // NOTE: Replace endpointUrl with your server endpoint that accepts multipart/form-data
+  const endpointUrl = '/submit-application'; // <-- change this to your real server route
+
+  const payload = new FormData(form);
+  // append app number
+  payload.append('applicationNumber', appNum);
+
+  // if you want to send preview PDF as well, you can generate it and append the blob here (optional)
+  // const pdfBlob = await generatePreviewPdfBlob(); payload.append('applicationPdf', pdfBlob, `${appNum}.pdf`);
+
+  try{
+    const res = await fetch(endpointUrl, { method:'POST', body: payload });
+    if(res.ok){ alert('Application submitted successfully.'); }
+    else { alert('Server returned an error. Check console.'); console.error(await res.text()); }
+  } catch(err){
+    alert('Unable to submit — server endpoint not configured or network error. See console.'); console.error(err);
+  }
+}
+
+</script>
+</body>
+</html>
